@@ -1,27 +1,35 @@
 # Python Concurrency Engineering Warfare
 
-Learn Python concurrency from shared memory to distributed database correctness. Each lesson follows problem → experiment → solution → trade-offs → checkpoint.
+Created by Guru · Built for the passion of learning.
 
-## Curriculum
+[Interactive learning arena](https://python-concurrency-engineering-warfare-bapuoldtown.vercel.app)
 
-1. Synchronous execution, threads and I/O-bound workloads
-2. Process pools, CPU-bound workloads and separate memory
-3. Mutex, RLock, semaphore and barrier
-4. Asyncio, blocking versus nonblocking I/O
-5. Thread queues and asyncio queues, bounded work and backpressure
-6. Production concurrency and measurement
-7. PostgreSQL concurrency: lost update, atomic SQL, pessimistic locking, optimistic locking, deadlocks, consistent lock ordering, connection pooling, PgBouncer and async database access.
+## Start here
 
-## Learning arena
+Clone this repository, install Python 3.10+ and uv, then run `uv sync`. All original Python experiments live at the repository root. Run one at a time using `uv run python -u <filename>.py`. Instrumented experiments keep the metrics endpoint running; press Ctrl+C before starting the next.
 
-Open `index.html` in a browser for the interactive course. It is a static simulation, not a live database or Kubernetes cluster. The site contains revision notes, adjustable experiments, and checkpoints.
+## Mission map
 
-## Local lab setup
+| Mission | Original scripts | Evidence |
+|---|---|---|
+| 001 Sync | mission_001_sync.py | [Partial capture](evidence/001-sync/terminal-output.txt) |
+| 002 Threads | mission_002_threadpool.py | [Terminal](evidence/002-threadpool/terminal-output.txt) |
+| 003 Processes | mission_003_processpool.py, mission_003_processpool_metrics.py | [Benchmark](evidence/003-processpool/terminal-output.txt), [Metrics](evidence/003-processpool/metrics-output.txt) |
+| 004 Mutex/RLock | mutex_experiment.py, mutex_solution.py, mission_004_rlock.py, mission_004_rlock_banking.py | [RLock](evidence/004-mutex/rlock-output.txt), [Banking](evidence/004-mutex/banking-output.txt) |
+| 005 Semaphore | mission_005_semaphore.py | [Terminal](evidence/005-semaphore/terminal-output.txt) |
+| 006 Asyncio | mission_006_asyncio.py, asyncio_queue_simple.py | [Asyncio](evidence/006-asyncio/terminal-output.txt); no queue capture |
+| 007 PostgreSQL | mission_007_*.py | [Database evidence](evidence/007-database-concurrency/) |
 
-Use Python 3.10+ and uv. Run `uv init` if starting in an empty local lab directory, then `uv add "psycopg[binary]" psycopg-pool python-dotenv`. Create a dedicated PostgreSQL database `python_concurrency_lab` and configure environment variables PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD. Never commit `.env`. Run exercises only on disposable test data.
+## Database setup
 
-## Evidence
+Create a dedicated disposable PostgreSQL database named python_concurrency_lab. Configure PGHOST, PGPORT, PGDATABASE, PGUSER and PGPASSWORD using .env (never commit it); see .env.example. Execute [setup.sql](setup.sql) in that database. The scripts reset balances; never run on production data. The experiments assume READ COMMITTED. Version-aware writers must maintain version consistently. Sleeps widen race windows but do not guarantee scheduling.
 
-Observed in the learning session: lost update approved 2 withdrawals against ₹1,000 with final balance ₹300; atomic update approved 1; optimistic update detected a conflict and ended at version 1; async pool served 9 tasks using 3 backend PIDs in 6.03 seconds. Pessimistic locking and synchronous pooling were learner-confirmed, without detailed logs. Deadlock and PgBouncer deployment are not independently verified. No raw local files are claimed to be uploaded.
+## Observability
 
-Built for the passion of learning.
+Run `docker compose up -d`. Prometheus: http://127.0.0.1:9090; Grafana: http://127.0.0.1:3300. Python exports metrics at port 8000; Prometheus scrapes every two seconds using host.docker.internal (Docker Desktop). Grafana queries Prometheus. See [compose.yml](compose.yml) and [observability](observability/). Counters retain events while process lives; gauges can miss short-lived changes between scrapes. Stop services with `docker compose down`.
+
+## Evidence and caveats
+
+The sync capture ends before completion. Threads completed 1110 tasks in 223.923s. CPU benchmark: sync 12.495s, threads 14.947s, processes 6.608s. Semaphore: 20.173s. Asyncio: 100 tasks in 1.061s. These are individual local runs, not universal benchmarks.
+
+Known original code issues: sync throughput uses 30 instead of actual task count; RLock banking approves without deducting the balance (confirmed by evidence). These are retained as teaching examples. Database captures verify lost update, atomic SQL, pessimistic and optimistic locking. Deadlock and pool captures are not uploaded. PgBouncer is conceptual. The website simulates execution, not a live database.
