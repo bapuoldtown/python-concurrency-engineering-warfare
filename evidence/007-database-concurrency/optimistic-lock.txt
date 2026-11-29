@@ -1,0 +1,11 @@
+Worker 2: Balance=1000, Version=0Worker 1: Balance=1000, Version=0
+
+Worker 2: Approved
+Worker 1: Version conflict, attempt 1
+Worker 1: Balance=300, Version=1
+Worker 1: Rejected
+
+--- FINAL RESULTS ---
+Successful withdrawals: 1
+Final balance: 300
+Final version: 1

@@ -1,0 +1,12 @@
+Worker 1: Requesting row lock
+Worker 2: Requesting row lock
+Worker 1: Acquired row lock
+Worker 1: Read balance 1000
+Worker 1: Approved
+Worker 2: Acquired row lock
+Worker 2: Read balance 300
+Worker 2: Rejected
+
+--- FINAL RESULTS ---
+Successful withdrawals: 1
+Final balance: 300

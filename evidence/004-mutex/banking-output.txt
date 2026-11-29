@@ -1,0 +1,9 @@
+Initial balance: 1000
+ThreadPoolExecutor-0_0 | Withdrawn: 300 | Remaining: 1000
+ThreadPoolExecutor-0_0 | Withdrawn: 300 | Remaining: 1000
+ThreadPoolExecutor-0_0 | Withdrawn: 300 | Remaining: 1000
+ThreadPoolExecutor-0_1 | Withdrawn: 300 | Remaining: 1000
+ThreadPoolExecutor-0_0 | Withdrawn: 300 | Remaining: 1000
+Successful withdrawals: 5
+Failed withdrawals: 0
+Final balance: 1000

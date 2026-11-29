@@ -1,0 +1,4 @@
+Worker 1: Approved
+Worker 2: Rejected
+Successful withdrawals: 1
+Final balance: 300

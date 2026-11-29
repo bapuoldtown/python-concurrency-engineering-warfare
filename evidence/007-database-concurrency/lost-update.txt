@@ -1,0 +1,13 @@
+Worker 1 read balance: 1000
+Worker 2 read balance: 1000
+Worker 2 calculated: 300Worker 1 calculated: 300
+
+Worker 1: Approved
+Worker 2: Approved
+
+--- FINAL RESULTS ---
+Initial balance: 1000
+Successful withdrawals: 2
+Total approved amount: 1400
+Final balance: 300
+Unaccounted amount: 700

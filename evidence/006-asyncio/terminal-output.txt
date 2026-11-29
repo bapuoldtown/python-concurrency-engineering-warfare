@@ -1,0 +1,204 @@
+Metrics available on port 8000
+Task 1 started | PID=17048 | TID=29372
+Task 2 started | PID=17048 | TID=29372
+Task 3 started | PID=17048 | TID=29372
+Task 4 started | PID=17048 | TID=29372
+Task 5 started | PID=17048 | TID=29372
+Task 6 started | PID=17048 | TID=29372
+Task 7 started | PID=17048 | TID=29372
+Task 8 started | PID=17048 | TID=29372
+Task 9 started | PID=17048 | TID=29372
+Task 10 started | PID=17048 | TID=29372
+Task 11 started | PID=17048 | TID=29372
+Task 12 started | PID=17048 | TID=29372
+Task 13 started | PID=17048 | TID=29372
+Task 14 started | PID=17048 | TID=29372
+Task 15 started | PID=17048 | TID=29372
+Task 16 started | PID=17048 | TID=29372
+Task 17 started | PID=17048 | TID=29372
+Task 18 started | PID=17048 | TID=29372
+Task 19 started | PID=17048 | TID=29372
+Task 20 started | PID=17048 | TID=29372
+Task 21 started | PID=17048 | TID=29372
+Task 22 started | PID=17048 | TID=29372
+Task 23 started | PID=17048 | TID=29372
+Task 24 started | PID=17048 | TID=29372
+Task 25 started | PID=17048 | TID=29372
+Task 26 started | PID=17048 | TID=29372
+Task 27 started | PID=17048 | TID=29372
+Task 28 started | PID=17048 | TID=29372
+Task 29 started | PID=17048 | TID=29372
+Task 30 started | PID=17048 | TID=29372
+Task 31 started | PID=17048 | TID=29372
+Task 32 started | PID=17048 | TID=29372
+Task 33 started | PID=17048 | TID=29372
+Task 34 started | PID=17048 | TID=29372
+Task 35 started | PID=17048 | TID=29372
+Task 36 started | PID=17048 | TID=29372
+Task 37 started | PID=17048 | TID=29372
+Task 38 started | PID=17048 | TID=29372
+Task 39 started | PID=17048 | TID=29372
+Task 40 started | PID=17048 | TID=29372
+Task 41 started | PID=17048 | TID=29372
+Task 42 started | PID=17048 | TID=29372
+Task 43 started | PID=17048 | TID=29372
+Task 44 started | PID=17048 | TID=29372
+Task 45 started | PID=17048 | TID=29372
+Task 46 started | PID=17048 | TID=29372
+Task 47 started | PID=17048 | TID=29372
+Task 48 started | PID=17048 | TID=29372
+Task 49 started | PID=17048 | TID=29372
+Task 50 started | PID=17048 | TID=29372
+Task 51 started | PID=17048 | TID=29372
+Task 52 started | PID=17048 | TID=29372
+Task 53 started | PID=17048 | TID=29372
+Task 54 started | PID=17048 | TID=29372
+Task 55 started | PID=17048 | TID=29372
+Task 56 started | PID=17048 | TID=29372
+Task 57 started | PID=17048 | TID=29372
+Task 58 started | PID=17048 | TID=29372
+Task 59 started | PID=17048 | TID=29372
+Task 60 started | PID=17048 | TID=29372
+Task 61 started | PID=17048 | TID=29372
+Task 62 started | PID=17048 | TID=29372
+Task 63 started | PID=17048 | TID=29372
+Task 64 started | PID=17048 | TID=29372
+Task 65 started | PID=17048 | TID=29372
+Task 66 started | PID=17048 | TID=29372
+Task 67 started | PID=17048 | TID=29372
+Task 68 started | PID=17048 | TID=29372
+Task 69 started | PID=17048 | TID=29372
+Task 70 started | PID=17048 | TID=29372
+Task 71 started | PID=17048 | TID=29372
+Task 72 started | PID=17048 | TID=29372
+Task 73 started | PID=17048 | TID=29372
+Task 74 started | PID=17048 | TID=29372
+Task 75 started | PID=17048 | TID=29372
+Task 76 started | PID=17048 | TID=29372
+Task 77 started | PID=17048 | TID=29372
+Task 78 started | PID=17048 | TID=29372
+Task 79 started | PID=17048 | TID=29372
+Task 80 started | PID=17048 | TID=29372
+Task 81 started | PID=17048 | TID=29372
+Task 82 started | PID=17048 | TID=29372
+Task 83 started | PID=17048 | TID=29372
+Task 84 started | PID=17048 | TID=29372
+Task 85 started | PID=17048 | TID=29372
+Task 86 started | PID=17048 | TID=29372
+Task 87 started | PID=17048 | TID=29372
+Task 88 started | PID=17048 | TID=29372
+Task 89 started | PID=17048 | TID=29372
+Task 90 started | PID=17048 | TID=29372
+Task 91 started | PID=17048 | TID=29372
+Task 92 started | PID=17048 | TID=29372
+Task 93 started | PID=17048 | TID=29372
+Task 94 started | PID=17048 | TID=29372
+Task 95 started | PID=17048 | TID=29372
+Task 96 started | PID=17048 | TID=29372
+Task 97 started | PID=17048 | TID=29372
+Task 98 started | PID=17048 | TID=29372
+Task 99 started | PID=17048 | TID=29372
+Task 100 started | PID=17048 | TID=29372
+Task 1 completed
+Task 3 completed
+Task 7 completed
+Task 15 completed
+Task 31 completed
+Task 30 completed
+Task 14 completed
+Task 29 completed
+Task 28 completed
+Task 6 completed
+Task 13 completed
+Task 27 completed
+Task 26 completed
+Task 12 completed
+Task 25 completed
+Task 24 completed
+Task 2 completed
+Task 5 completed
+Task 11 completed
+Task 23 completed
+Task 22 completed
+Task 10 completed
+Task 21 completed
+Task 20 completed
+Task 4 completed
+Task 9 completed
+Task 19 completed
+Task 18 completed
+Task 36 completed
+Task 8 completed
+Task 17 completed
+Task 35 completed
+Task 34 completed
+Task 16 completed
+Task 33 completed
+Task 32 completed
+Task 63 completed
+Task 62 completed
+Task 61 completed
+Task 60 completed
+Task 70 completed
+Task 64 completed
+Task 59 completed
+Task 58 completed
+Task 57 completed
+Task 56 completed
+Task 55 completed
+Task 54 completed
+Task 53 completed
+Task 52 completed
+Task 51 completed
+Task 50 completed
+Task 49 completed
+Task 48 completed
+Task 47 completed
+Task 46 completed
+Task 79 completed
+Task 66 completed
+Task 45 completed
+Task 44 completed
+Task 43 completed
+Task 42 completed
+Task 41 completed
+Task 40 completed
+Task 77 completed
+Task 38 completed
+Task 75 completed
+Task 73 completed
+Task 68 completed
+Task 69 completed
+Task 72 completed
+Task 65 completed
+Task 39 completed
+Task 78 completed
+Task 76 completed
+Task 37 completed
+Task 71 completed
+Task 74 completed
+Task 67 completed
+Task 100 completed
+Task 98 completed
+Task 94 completed
+Task 86 completed
+Task 81 completed
+Task 82 completed
+Task 89 completed
+Task 95 completed
+Task 88 completed
+Task 97 completed
+Task 92 completed
+Task 91 completed
+Task 90 completed
+Task 85 completed
+Task 80 completed
+Task 96 completed
+Task 93 completed
+Task 87 completed
+Task 84 completed
+Task 83 completed
+Task 99 completed
+Completed: 100
+Elapsed: 1.061s
+Throughput: 94.22

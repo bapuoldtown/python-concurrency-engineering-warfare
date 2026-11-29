@@ -1,0 +1,8 @@
+The lock type enetered is lock
+First acquisition successful
+Second acquisition timed out
+Experiment completed
+The lock type enetered is RLock
+First acquisition successful
+Second acquisition successful
+Experiment completed
